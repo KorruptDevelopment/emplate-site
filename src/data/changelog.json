@@ -1,0 +1,52 @@
+[
+  {
+    "version": "3.2.0",
+    "date": "March 14, 2025",
+    "type": "major",
+    "changes": [
+      { "type": "new", "text": "New advanced crafting system" },
+      { "type": "new", "text": "Added 15 new imported vehicles" },
+      { "type": "new", "text": "Gang wars system with territories" },
+      { "type": "improvement", "text": "Economy system optimization" },
+      { "type": "improvement", "text": "HUD interface overhaul" },
+      { "type": "fix", "text": "Synchronization bug fix" },
+      { "type": "fix", "text": "Fixed collisions on the custom map" }
+    ]
+  },
+  {
+    "version": "3.1.5",
+    "date": "February 28, 2025",
+    "type": "minor",
+    "changes": [
+      { "type": "new", "text": "Added UberEats delivery job" },
+      { "type": "improvement", "text": "Improved server performance" },
+      { "type": "improvement", "text": "Police system update" },
+      { "type": "fix", "text": "Inventory bug fix" },
+      { "type": "fix", "text": "Random teleportation fix" },
+      { "type": "remove", "text": "Removed OP weapons" }
+    ]
+  },
+  {
+    "version": "3.1.0",
+    "date": "February 15, 2025",
+    "type": "minor",
+    "changes": [
+      { "type": "new", "text": "New residential district" },
+      { "type": "new", "text": "RP marriage system" },
+      { "type": "improvement", "text": "Increased payouts for legal jobs" },
+      { "type": "fix", "text": "Client crash fix" }
+    ]
+  },
+  {
+    "version": "3.0.0",
+    "date": "February 1, 2025",
+    "type": "major",
+    "changes": [
+      { "type": "new", "text": "Migration to OneSync Infinity" },
+      { "type": "new", "text": "Complete economy overhaul" },
+      { "type": "new", "text": "New progression system" },
+      { "type": "improvement", "text": "Optimized, expanded map" },
+      { "type": "improvement", "text": "128 player slots" }
+    ]
+  }
+]

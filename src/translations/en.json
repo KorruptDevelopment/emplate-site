@@ -1,0 +1,226 @@
+{
+  "nav": {
+    "home": "Home",
+    "whitelist": "Whitelist",
+    "rules": "Rules",
+    "changelog": "Changelog"
+  },
+  "common": {
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "home": {
+    "hero": {
+      "season": "New season available",
+      "subtitle": "Dive into the most immersive universe: balanced economy, story-driven jobs, and a passionate community await you on"
+    },
+    "cta": {
+      "connect": { "label": "Connect", "aria": "Connect to the FiveM server" },
+      "copyIp": { "label": "Copy IP", "done": "IP copied ✓", "aria": "Copy the server IP address" },
+      "title": "Ready for adventure?",
+      "subtitle": "Join thousands of players in the ultimate RP experience",
+      "playNow": "Play now"
+    },
+    "stats": {
+      "players": "Players online",
+      "status": "Server status",
+      "ping": "Average ping (API)"
+    },
+    "a11y": {
+      "serverOnline": "Server online",
+      "serverOffline": "Server offline"
+    },
+    "quick": {
+      "title": "Get started in",
+      "highlight": "3 steps",
+      "subtitle": "Join our server in just a few minutes",
+      "stepLabel": "Step {{step}}",
+      "steps": {
+        "install":  { "title": "Install FiveM", "desc": "Download the client from fivem.net" },
+        "discord":  { "title": "Join Discord", "desc": "Whitelist and rules in a few clicks" },
+        "connect":  { "title": "Connect", "desc": "Launch FiveM and join the server" }
+      }
+    },
+    "features": {
+      "title": "Why",
+      "highlight": "join us?",
+      "subtitle": "A unique RP experience with tailor-made features",
+      "stability": { "title": "Max stability", "desc": "Optimized server with 99.9% uptime and advanced anti-lag" },
+      "content":   { "title": "Exclusive content", "desc": "Custom scripts, imported vehicles and unique maps" },
+      "community": { "title": "Active community", "desc": "5,000+ members and staff available 24/7" },
+      "events":    { "title": "Regular events", "desc": "Tournaments, special missions and exclusive rewards" },
+      "progress":  { "title": "RPG progression", "desc": "Levels, skills, and talent trees system" },
+      "support":   { "title": "Premium support", "desc": "Fast assistance and Discord ticketing" }
+    },
+    "showcase": {
+      "title": "Discover",
+      "highlight": "the Experience",
+      "subtitle": "A server built for RP lovers, packed with unique features",
+      "learnMore": "Learn more",
+      "items": {
+        "economy":   { "title": "Realistic economy", "desc": "Dynamic prices, balanced incomes and a living market." },
+        "jobs":      { "title": "Varied jobs",       "desc": "Many story-driven jobs with progression." },
+        "events":    { "title": "Regular events",    "desc": "Weekly animations, missions and tournaments." },
+        "community": { "title": "Active community",  "desc": "Engaged players and responsive staff." },
+        "maps":      { "title": "Custom maps",       "desc": "Unique locations and reworked landmarks." },
+        "support":   { "title": "24/7 support",      "desc": "Ticketing system and fast assistance." }
+      }
+    }
+  },
+  "whitelist": {
+    "badge": "Online application",
+    "title": "Whitelist",
+    "subtitle": "Join our RP community by completing each step of the form.",
+    "prereq": {
+      "title": "Requirements",
+      "required": "Required",
+      "recommended": "Recommended"
+    },
+    "requirements": {
+      "age": "Be at least 16 years old",
+      "discord": "Have Discord with a microphone",
+      "rules": "Accept the rules",
+      "experience": "RP experience preferred"
+    },
+    "steps": {
+      "labels": {
+        "step1": "Personal info",
+        "step2": "Experience & Motivation",
+        "step3": "Validation"
+      }
+    },
+    "form": {
+      "labels": {
+        "name": "Full RP name",
+        "age": "Age",
+        "discord": "Discord",
+        "email": "Email",
+        "experience": "RP experience",
+        "motivation": "Motivation"
+      },
+      "placeholders": {
+        "name": "John Doe",
+        "age": "18",
+        "discord": "username#0000",
+        "email": "john@example.com",
+        "experience": "Describe your RP experience…",
+        "motivation": "Why do you want to join us? (min 30 characters)"
+      },
+      "hints": {
+        "nameRequired": "Name is required.",
+        "ageMin": "You must be at least 16.",
+        "discordRequired": "Please enter your Discord handle.",
+        "emailInvalid": "Invalid email address.",
+        "motivationMin": "Please provide more details (≥ 30 characters)."
+      }
+    },
+    "confirm": {
+      "label": "I have read and accept the server rules",
+      "requiredNotice": "You must accept the rules to submit your application."
+    },
+    "summary": {
+      "title": "Summary",
+      "name": "Name:",
+      "age": "Age:",
+      "discord": "Discord:",
+      "email": "Email:"
+    },
+    "nav": { "prev": "Previous", "next": "Next" },
+    "submit": "Submit",
+    "errors": {
+      "submit": "Submission failed",
+      "retry": "An error occurred while sending. Please try again shortly."
+    },
+    "success": {
+      "title": "Application sent!",
+      "desc": "We will get back to you within 24–48h on Discord."
+    }
+  },
+  "rules": {
+    "title": "Rules",
+    "subtitle": "Read these rules carefully to ensure the best RP experience.",
+    "search": {
+      "label": "Search a rule",
+      "placeholder": "Search (e.g. ‘robbery’, ‘VDM’, ‘radio’)…"
+    },
+    "accept": {
+      "cta": "I have read & accept the rules",
+      "saved": "Consent saved"
+    },
+    "stats": {
+      "rules": "Rules",
+      "updated": "Updated",
+      "staff": "Active staff",
+      "fairplay": "Fair-play"
+    },
+    "count": "{{count}} rule",
+    "count_plural": "{{count}} rules",
+    "copyLinkTitle": "Copy link to this rule",
+    "note": {
+      "title": "Important note",
+      "text": "Failure to comply with these rules may result in sanctions ranging from a warning to a permanent ban. Staff may change these rules at any time. If in doubt, contact a staff member on Discord."
+    }
+  },
+  "changelog": {
+    "title": "Changelog",
+    "subtitle": "Follow the latest updates and improvements of the server",
+    "loading": "Loading changelog…",
+    "errors": { "load": "Unable to load the changelog." },
+    "filters": {
+      "label": "Filters:",
+      "new": "New",
+      "improvements": "Improvements",
+      "fixes": "Fixes",
+      "removals": "Removals",
+      "reset": "Reset"
+    },
+    "badges": { "new": "New" },
+    "stats": {
+      "currentVersion": "Current version",
+      "updates": "Updates",
+      "fixedBugs": "Bugs fixed"
+    },
+    "markAsSeen": "Mark latest version as seen",
+    "version": "Version",
+    "release": { "major": "Major" },
+    "permalink": "Permalink",
+    "copied": "Copied",
+    "show": "Show",
+    "hide": "Hide",
+    "roadmap": {
+      "title": "Coming soon",
+      "items": [
+        "Customizable housing system",
+        "New skills & talents system",
+        "Dynamic in-game events"
+      ]
+    }
+  },
+  "footer": {
+    "about": "The most immersive FiveM RP server in France.",
+    "navigation": "Navigation",
+    "community": "Community",
+    "server": "Server",
+    "ip": "IP",
+    "slots": "Slots",
+    "map": "Map",
+    "madeWith": "Made with",
+    "byCommunity": "by Elurym"
+  },
+  "notfound": {
+    "title": "Page not found",
+    "description": "Oops… this page doesn’t exist (or no longer does). Check the URL or go back to the homepage.",
+    "backHome": "Back to homepage"
+  },
+  "error": {
+    "title": "An error occurred",
+    "subtitle": "Don't panic—this can happen. You can try again or come back later.",
+    "actions": {
+      "retry": "Try again",
+      "home": "Home",
+      "support": "Contact support"
+    },
+    "details": "Technical details",
+    "unknown": "Unknown error"
+  }
+}

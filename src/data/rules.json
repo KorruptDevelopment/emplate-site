@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "updated": "Sept. 2025",
+    "staff": 12,
+    "fairplay": "100%"
+  },
+  "categories": [
+    {
+      "id": "general",
+      "title": "General Rules",
+      "icon": "Shield",
+      "color": "purple",
+      "rules": [
+        "Respect towards all players is mandatory",
+        "Metagaming (using out-of-RP information) is forbidden",
+        "No powergaming (forcing impossible actions)",
+        "New Life Rule applies after every death",
+        "Disconnecting during an RP scene is forbidden",
+        "Fear RP must always be respected",
+        "No revenge kill after an RP death"
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Communication",
+      "icon": "Mic",
+      "color": "blue",
+      "rules": [
+        "A working microphone of good quality is mandatory",
+        "Speak only in RP in-game",
+        "Use the radio sparingly",
+        "No soundboards or music in voice chat",
+        "OOC chat only in /ooc if necessary",
+        "Respect the appropriate Discord channels"
+      ]
+    },
+    {
+      "id": "vehicles",
+      "title": "Vehicles",
+      "icon": "Car",
+      "color": "green",
+      "rules": [
+        "Realistic driving is mandatory",
+        "No VDM (Vehicle Deathmatch)",
+        "Respect traffic laws in the city",
+        "Stealing service vehicles is forbidden",
+        "No unrealistic stunts",
+        "Speed limit: 80km/h in city, 150km/h on highway"
+      ]
+    },
+    {
+      "id": "illegal",
+      "title": "Illegal Activities",
+      "icon": "AlertTriangle",
+      "color": "red",
+      "rules": [
+        "Robberies require at least 2 police officers on duty",
+        "No more than 4 criminals per robbery",
+        "30-minute cooldown between robberies",
+        "Hostage-taking requires victim’s consent",
+        "No killing without valid RP reason",
+        "Safe zones are off-limits for illegal actions"
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Public Services",
+      "icon": "Heart",
+      "color": "pink",
+      "rules": [
+        "LSPD: Follow hierarchy and procedures",
+        "EMS: Priority to life-threatening emergencies",
+        "No corruption without staff approval",
+        "Respect service equipment",
+        "Wear regulation uniform while on duty",
+        "Professional radio use only"
+      ]
+    },
+    {
+      "id": "sanctions",
+      "title": "Sanctions",
+      "icon": "Ban",
+      "color": "orange",
+      "rules": [
+        "Verbal warning for first offense",
+        "Temporary kick for repeat offenses",
+        "Ban from 24h to 7 days depending on severity",
+        "Permanent ban for serious cases",
+        "Appeal possible on Discord",
+        "Staff has the final say"
+      ]
+    }
+  ]
+}

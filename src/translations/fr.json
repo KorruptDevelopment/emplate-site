@@ -1,0 +1,226 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "whitelist": "Whitelist",
+    "rules": "Règles",
+    "changelog": "Changelog"
+  },
+  "common": {
+    "online": "En ligne",
+    "offline": "Hors ligne"
+  },
+  "home": {
+    "hero": {
+      "season": "Nouvelle saison disponible",
+      "subtitle": "Plongez dans l’univers le plus immersif : économie équilibrée, métiers scénarisés et une communauté passionnée vous attendent sur"
+    },
+    "cta": {
+      "connect": { "label": "Se connecter", "aria": "Se connecter au serveur FiveM" },
+      "copyIp": { "label": "Copier l’IP", "done": "IP copiée ✓", "aria": "Copier l'adresse IP du serveur" },
+      "title": "Prêt pour l’aventure ?",
+      "subtitle": "Rejoignez des milliers de joueurs dans l’expérience RP ultime",
+      "playNow": "Jouer maintenant"
+    },
+    "stats": {
+      "players": "Joueurs en ligne",
+      "status": "Statut serveur",
+      "ping": "Ping moyen (API)"
+    },
+    "a11y": {
+      "serverOnline": "Serveur en ligne",
+      "serverOffline": "Serveur hors ligne"
+    },
+    "quick": {
+      "title": "Commencez en",
+      "highlight": "3 étapes",
+      "subtitle": "Rejoignez notre serveur en quelques minutes seulement",
+      "stepLabel": "Étape {{step}}",
+      "steps": {
+        "install":  { "title": "Installer FiveM", "desc": "Téléchargez le client depuis fivem.net" },
+        "discord":  { "title": "Rejoindre Discord", "desc": "Whitelist et règles en quelques clics" },
+        "connect":  { "title": "Se connecter", "desc": "Lancez FiveM et rejoignez le serveur" }
+      }
+    },
+    "features": {
+      "title": "Pourquoi",
+      "highlight": "nous rejoindre ?",
+      "subtitle": "Une expérience RP unique avec des fonctionnalités développées sur mesure",
+      "stability": { "title": "Stabilité maximale", "desc": "Serveur optimisé avec 99.9% d'uptime et anti-lag avancé" },
+      "content":   { "title": "Contenu exclusif", "desc": "Scripts customs, véhicules imports et maps uniques" },
+      "community": { "title": "Communauté active", "desc": "Plus de 5000 membres et staff disponible 24/7" },
+      "events":    { "title": "Events réguliers", "desc": "Tournois, missions spéciales et récompenses exclusives" },
+      "progress":  { "title": "Progression RPG", "desc": "Système de niveaux, compétences et arbres de talents" },
+      "support":   { "title": "Support premium", "desc": "Assistance rapide et système de tickets Discord" }
+    },
+    "showcase": {
+      "title": "Découvrez",
+      "highlight": "l'Expérience",
+      "subtitle": "Un serveur pensé pour les passionnés du roleplay, avec des fonctionnalités uniques",
+      "learnMore": "En savoir plus",
+      "items": {
+        "economy":   { "title": "Économie réaliste",  "desc": "Prix dynamiques, salaires équilibrés et marché vivant." },
+        "jobs":      { "title": "Métiers variés",     "desc": "Nombreux métiers scénarisés avec progression." },
+        "events":    { "title": "Events réguliers",   "desc": "Animations hebdomadaires, missions et tournois." },
+        "community": { "title": "Communauté active",  "desc": "Staff présent et joueurs investis au quotidien." },
+        "maps":      { "title": "Maps customs",       "desc": "Cartes uniques et lieux iconiques retravaillés." },
+        "support":   { "title": "Support 24/7",       "desc": "Système de tickets et assistance réactive." }
+      }
+    }
+  },
+  "whitelist": {
+    "badge": "Candidature en ligne",
+    "title": "Whitelist",
+    "subtitle": "Rejoignez notre communauté RP en remplissant chaque étape du formulaire.",
+    "prereq": {
+      "title": "Prérequis",
+      "required": "Requis",
+      "recommended": "Recommandé"
+    },
+    "requirements": {
+      "age": "Avoir minimum 16 ans",
+      "discord": "Avoir Discord avec micro",
+      "rules": "Accepter le règlement",
+      "experience": "Expérience RP préférable"
+    },
+    "steps": {
+      "labels": {
+        "step1": "Infos personnelles",
+        "step2": "Expérience & Motivation",
+        "step3": "Validation"
+      }
+    },
+    "form": {
+      "labels": {
+        "name": "Nom RP complet",
+        "age": "Âge",
+        "discord": "Discord",
+        "email": "Email",
+        "experience": "Expérience RP",
+        "motivation": "Motivation"
+      },
+      "placeholders": {
+        "name": "John Doe",
+        "age": "18",
+        "discord": "username#0000",
+        "email": "john@example.com",
+        "experience": "Décrivez votre expérience RP…",
+        "motivation": "Pourquoi souhaitez-vous nous rejoindre ? (30 caractères minimum)"
+      },
+      "hints": {
+        "nameRequired": "Le nom est requis.",
+        "ageMin": "Vous devez avoir au moins 16 ans.",
+        "discordRequired": "Entrez votre pseudo Discord.",
+        "emailInvalid": "Adresse email invalide.",
+        "motivationMin": "Merci de détailler (≥ 30 caractères)."
+      }
+    },
+    "confirm": {
+      "label": "J’ai lu et j’accepte le règlement du serveur",
+      "requiredNotice": "Vous devez accepter le règlement pour envoyer la candidature."
+    },
+    "summary": {
+      "title": "Résumé",
+      "name": "Nom :",
+      "age": "Âge :",
+      "discord": "Discord :",
+      "email": "Email :"
+    },
+    "nav": { "prev": "Précédent", "next": "Suivant" },
+    "submit": "Envoyer",
+    "errors": {
+      "submit": "Envoi impossible",
+      "retry": "Une erreur est survenue lors de l’envoi. Réessaie dans un instant."
+    },
+    "success": {
+      "title": "Candidature envoyée !",
+      "desc": "Nous vous répondrons sous 24–48h sur Discord."
+    }
+  },
+  "rules": {
+    "title": "Règlement",
+    "subtitle": "Lisez attentivement ces règles pour garantir une expérience RP optimale.",
+    "search": {
+      "label": "Rechercher une règle",
+      "placeholder": "Rechercher (ex: ‘braquage’, ‘VDM’, ‘radio’)…"
+    },
+    "accept": {
+      "cta": "J’ai lu & j’accepte les règles",
+      "saved": "Accord enregistré"
+    },
+    "stats": {
+      "rules": "Règles",
+      "updated": "MàJ",
+      "staff": "Staff actif",
+      "fairplay": "Fair-play"
+    },
+    "count": "{{count}} règle",
+    "count_plural": "{{count}} règles",
+    "copyLinkTitle": "Copier le lien vers cette règle",
+    "note": {
+      "title": "Note importante",
+      "text": "Le non-respect de ces règles peut entraîner des sanctions allant de l’avertissement au bannissement permanent. Le staff se réserve le droit de modifier ces règles à tout moment. En cas de doute, contactez un membre du staff sur Discord."
+    }
+  },
+  "changelog": {
+    "title": "Changelog",
+    "subtitle": "Suivez les dernières mises à jour et améliorations du serveur",
+    "loading": "Chargement du changelog…",
+    "errors": { "load": "Impossible de charger le changelog." },
+    "filters": {
+      "label": "Filtres :",
+      "new": "Nouveautés",
+      "improvements": "Améliorations",
+      "fixes": "Corrections",
+      "removals": "Retraits",
+      "reset": "Réinitialiser"
+    },
+    "badges": { "new": "Nouveau" },
+    "stats": {
+      "currentVersion": "Version actuelle",
+      "updates": "Mises à jour",
+      "fixedBugs": "Bugs corrigés"
+    },
+    "markAsSeen": "Marquer la dernière version comme lue",
+    "version": "Version",
+    "release": { "major": "Majeure" },
+    "permalink": "Permalien",
+    "copied": "Copié",
+    "show": "Afficher",
+    "hide": "Masquer",
+    "roadmap": {
+      "title": "Prochainement",
+      "items": [
+        "Système de housing personnalisable",
+        "Nouveau système de skills et talents",
+        "Événements dynamiques en jeu"
+      ]
+    }
+  },
+  "footer": {
+    "about": "Le serveur FiveM RP le plus immersif de France.",
+    "navigation": "Navigation",
+    "community": "Communauté",
+    "server": "Serveur",
+    "ip": "IP",
+    "slots": "Slots",
+    "map": "Map",
+    "madeWith": "Fait avec",
+    "byCommunity": "par Elurym"
+  },
+  "notfound": {
+    "title": "Page introuvable",
+    "description": "Oups… cette page n’existe pas (ou plus). Vérifie l’URL ou reviens à l’accueil.",
+    "backHome": "Retour à l’accueil"
+  },
+  "error": {
+    "title": "Une erreur est survenue",
+    "subtitle": "Pas de panique, ça peut arriver. Tu peux réessayer ou revenir plus tard.",
+    "actions": {
+      "retry": "Réessayer",
+      "home": "Accueil",
+      "support": "Contacter le support"
+    },
+    "details": "Détails techniques",
+    "unknown": "Erreur inconnue"
+  }
+}
